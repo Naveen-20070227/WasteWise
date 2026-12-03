@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+.vite/
+*.tsbuildinfo
+
+# Environment variables
+.env
+backend/.env
+frontend/.env
+
+# Model weights (large binaries, copy from Colab)
+model/*.pth
+model/*.pt
+model/*.onnx
+*.pth
+*.pt
+
+# Persistent data & user uploads
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3
+*.db
+*.sqlite3
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
